@@ -4,7 +4,7 @@
 
 A normal brightness slider should be easy to understand and use.
 
-This project intentionally does the opposite. The slider still changes brightness, but everything around it is designed to confuse and frustrate the user.
+This Assignment intentionally does the opposite. The slider still changes brightness, but everything around it is designed to confuse and frustrate the user.
 
 ## Features
 
@@ -23,4 +23,4 @@ Every design choice was made to reduce usability and increase confusion. The int
 
 ## Conclusion
 
-This project turns a simple brightness slider into an unnecessarily confusing experience while still keeping it functional.
+This Assignment turns a simple brightness slider into an unnecessarily confusing experience while still keeping it functional.
