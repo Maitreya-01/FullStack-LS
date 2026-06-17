@@ -20,11 +20,6 @@ The goal was to take a simple and familiar UI component and redesign it in the m
 
 Every design choice was made to reduce usability and increase confusion. The interface provides misleading feedback, unnecessary distractions, and unpredictable behavior, creating a deliberately frustrating user experience.
 
-## Technologies Used
-
-* HTML
-* CSS
-* JavaScript
 
 ## Conclusion
 
