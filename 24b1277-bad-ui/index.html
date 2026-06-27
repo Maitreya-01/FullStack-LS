@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brightness Control From Hell</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="overlay"></div>
+
+    <div class="container">
+        <h1>☀️ Brightness Control From Hell ☀️</h1>
+
+        <p class="warning">
+            WARNING: Adjusting brightness may affect your destiny.
+        </p>
+
+        <div class="labels">
+            <span>MAXIMUM DARKNESS</span>
+            <span>BLINDING VOID</span>
+        </div>
+
+        <input
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            id="brightnessSlider"
+        >
+
+        <h2 id="fakePercent">Brightness: 847%</h2>
+
+        <div id="quote">
+            Your future depends on this slider.
+        </div>
+
+        <div id="status"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html> 

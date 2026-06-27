@@ -1,0 +1,84 @@
+body {
+    margin: 0;
+    font-family: "Comic Sans MS", cursive;
+    overflow: hidden;
+
+    background: repeating-linear-gradient(
+        45deg,
+        hotpink,
+        hotpink 30px,
+        yellow 30px,
+        yellow 60px,
+        cyan 60px,
+        cyan 90px
+    );
+
+    text-align: center;
+}
+
+.container {
+    margin-top: 80px;
+}
+
+h1 {
+    animation: shake 0.3s infinite;
+}
+
+.warning {
+    font-size: 22px;
+    font-weight: bold;
+    color: red;
+}
+
+#brightnessSlider {
+    width: 500px;
+    margin-top: 30px;
+    transform: rotate(180deg);
+}
+
+.labels {
+    display: flex;
+    justify-content: space-around;
+    width: 550px;
+    margin: auto;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+#fakePercent {
+    margin-top: 30px;
+}
+
+#quote {
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    min-height: 40px;
+}
+
+#status {
+    margin-top: 30px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#overlay {
+    position: fixed;
+    inset: 0;
+    background: black;
+    pointer-events: none;
+    transition: opacity 1s;
+    opacity: 0.5;
+}
+
+@keyframes shake {
+    0% {
+        transform: rotate(-2deg);
+    }
+    50% {
+        transform: rotate(2deg);
+    }
+    100% {
+        transform: rotate(-2deg);
+    }
+}
