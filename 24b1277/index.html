@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CarePlus Hospital</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header id="header">
+        <div class="container nav-container">
+            <div class="logo">CarePlus<span>+</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#appointment">Book Appointment</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <a href="tel:911" class="emergency-btn">Emergency</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="container hero-content animate-on-scroll">
+            <h1>Advanced Healthcare,<br> Compassionate Professionals.</h1>
+            <p>Providing world-class medical care with state-of-the-art technology and a patient-first approach. Your health is our priority.</p>
+            <div class="hero-buttons">
+                <a href="#appointment" class="btn btn-primary">Book a Consultation</a>
+                <a href="#services" class="btn btn-secondary">Our Departments</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="animate-on-scroll">Our Departments</h2>
+            <div class="grid">
+                <div class="card animate-on-scroll">
+                    <div class="card-icon"><i class="fas fa-heartbeat"></i></div>
+                    <h3>Cardiology</h3>
+                    <p>Comprehensive heart care utilizing the latest diagnostic and therapeutic technologies.</p>
+                </div>
+                <div class="card animate-on-scroll" style="transition-delay: 100ms;">
+                    <div class="card-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Neurology</h3>
+                    <p>Expert care for brain, spinal cord, and nervous system disorders.</p>
+                </div>
+                <div class="card animate-on-scroll" style="transition-delay: 200ms;">
+                    <div class="card-icon"><i class="fas fa-baby"></i></div>
+                    <h3>Pediatrics</h3>
+                    <p>Dedicated medical care for infants, children, and adolescents in a comforting environment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="testimonials">
+        <div class="container text-center animate-on-scroll">
+            <h2>Patient Success Stories</h2>
+            <div class="slider-container">
+                <div class="slide active">
+                    <p class="quote">"The care I received at CarePlus was phenomenal. The doctors truly listened to my concerns."</p>
+                    <h4>- Sarah Jenkins</h4>
+                </div>
+                <div class="slide">
+                    <p class="quote">"State-of-the-art facilities and a incredibly warm staff. I felt safe throughout my entire surgery."</p>
+                    <h4>- Michael Chen</h4>
+                </div>
+                <div class="slide">
+                    <p class="quote">"The pediatric ward is amazing. They made my daughter feel so comfortable during her stay."</p>
+                    <h4>- Elena Rodriguez</h4>
+                </div>
+                <button class="slider-btn prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+                <button class="slider-btn next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section id="appointment" class="appointment">
+        <div class="container appointment-container animate-on-scroll">
+            <div class="appointment-text">
+                <h2>Schedule an Appointment</h2>
+                <p>Fill out the form and our desk will contact you within 2 hours.</p>
+                
+                <div class="ux-features-box">
+                    <h3>UX Features Built-In:</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Dark/Light Mode Toggle</li>
+                        <li><i class="fas fa-check-circle"></i> Scroll Animations</li>
+                        <li><i class="fas fa-check-circle"></i> Interactive Slider</li>
+                        <li><i class="fas fa-check-circle"></i> Live Form Validation</li>
+                    </ul>
+                </div>
+            </div>
+            <form id="bookingForm" class="form-container">
+                <div class="input-group">
+                    <input type="text" id="name" placeholder="Full Name" required minlength="3">
+                    <span class="feedback-icon"></span>
+                </div>
+                <div class="input-group">
+                    <input type="email" id="email" placeholder="Email Address" required>
+                    <span class="feedback-icon"></span>
+                </div>
+                <select id="department" required>
+                    <option value="" disabled selected>Select Department</option>
+                    <option value="cardiology">Cardiology</option>
+                    <option value="neurology">Neurology</option>
+                    <option value="pediatrics">Pediatrics</option>
+                </select>
+                <input type="date" id="date" required>
+                <button type="submit" class="btn btn-primary btn-block" id="submitBtn">Request Appointment</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 CarePlus Hospital. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
